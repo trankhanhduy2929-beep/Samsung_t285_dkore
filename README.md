@@ -1,0 +1,1 @@
+# Samsung_t285_dkore
