@@ -1,0 +1,13 @@
+{
+  "domain": "dkore_dashboard",
+  "name": "Dkore Dashboard",
+  "codeowners": ["@trankhanhduy2929-beep"],
+  "config_flow": true,
+  "dependencies": ["http", "frontend", "lovelace"],
+  "documentation": "https://github.com/trankhanhduy2929-beep/dkore_dashboard",
+  "integration_type": "service",
+  "iot_class": "local_push",
+  "requirements": [],
+  "single_config_entry": true,
+  "version": "1.0.0"
+}

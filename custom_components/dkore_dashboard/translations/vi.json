@@ -1,0 +1,13 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Dkore Dashboard",
+        "description": "Tạo dashboard Lovelace riêng tên “Dkore” trong thanh bên Home Assistant. Bạn có thể chỉnh bố cục, thẻ và thiết bị như mọi dashboard khác; Dkore Panel sẽ mở đúng dashboard này khi vuốt lên từ thanh dưới."
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "Dkore Dashboard đã được thêm vào Home Assistant."
+    }
+  }
+}

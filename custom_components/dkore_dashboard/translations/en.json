@@ -1,0 +1,13 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Dkore Dashboard",
+        "description": "Create a separate Lovelace dashboard called “Dkore” in the Home Assistant sidebar. Edit its views, cards and entities like any dashboard; Dkore Panel opens this same dashboard when swiping up from the bottom bar."
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "Dkore Dashboard is already added to Home Assistant."
+    }
+  }
+}
