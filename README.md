@@ -20,7 +20,7 @@ Custom integration tạo một **Lovelace dashboard riêng tên “Dkore”** tr
 
 ### Cách 2 — Sao chép thủ công (hoặc dùng file zip)
 
-1. Giải nén `dist/ha-dkore-dashboard-1.0.0.zip` vào thư mục cấu hình Home Assistant (`/config`), hoặc sao chép thư mục `custom_components/dkore_dashboard` vào `/config/custom_components/dkore_dashboard`.
+1. Tải repository (**Code → Download ZIP**) hoặc dùng bản zip phát hành, rồi sao chép thư mục `custom_components/dkore_dashboard` vào `/config/custom_components/dkore_dashboard` trên Home Assistant.
 2. Khởi động lại Home Assistant.
 3. Vào **Settings → Devices & services → Add integration** → **Dkore Dashboard** → **Submit**.
 
